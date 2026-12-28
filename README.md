@@ -1,6 +1,6 @@
 # Dr Darren Thompson
 
-Physicist and software engineer in Melbourne. I build imaging systems, from camera acquisition through to GPU processing, mainly in C++, CUDA and Python.
+Physicist and Computer Scientist in Melbourne. I build imaging systems, from camera acquisition through to GPU processing, mainly in C++, CUDA and Python.
 
 I spent 16 years with CSIRO and the Australian Synchrotron working on X-ray CT, and I have a PhD in physics on fast 3D phase retrieval. I now work on camera acquisition and real-time GPU computer vision.
 
