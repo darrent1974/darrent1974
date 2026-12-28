@@ -2,13 +2,13 @@
 
 Physicist and Computer Scientist in Melbourne. I build imaging systems, from camera acquisition through to GPU processing, mainly in C++, CUDA and Python.
 
-I spent 16 years with CSIRO and the Australian Synchrotron working on X-ray CT, and I have a PhD in physics on fast 3D phase retrieval. I now work on camera acquisition and real-time GPU computer vision.
+I have over 30 years of experience building scientific and engineering software, including nearly 14 on the SIDRA traffic software and 16 with CSIRO and the Australian Synchrotron on X-ray CT. My PhD in physics was on fast 3D phase retrieval. I now work on camera acquisition and real-time GPU computer vision.
 
 ## Selected work
 
-- **Micro-CT beamline, Australian Synchrotron.** Acquisition and GPU processing software for the beamline. [Paper, 2026](https://doi.org/10.1107/S160057752600130X)
+- **Micro-CT beamline, Australian Synchrotron.** Led development of the beamline's full software pipeline, from camera drivers to CT processing. [Paper, 2026](https://doi.org/10.1107/S160057752600130X)
 - **Fast 3D phase retrieval.** Methods that work on the reconstructed volume instead of on each projection. [Paper, 2019](https://doi.org/10.1107/S1600577519002133) and [paper, 2023](https://doi.org/10.1364/JOSAA.494293)
-- **X-TRACT.** CSIRO's X-ray CT software, which I rewrote for Linux and GPU clusters. [Paper, 2012](https://doi.org/10.1109/eScience.2012.6404464)
+- **X-TRACT.** Primary developer of CSIRO's X-ray CT software. I rewrote it for Linux and GPU clusters and supported its users. [Paper, 2012](https://doi.org/10.1109/eScience.2012.6404464)
 - **ITK.** Merged changes to GPU FFT builds, C++20 support and Python wrapping. [My commits](https://github.com/InsightSoftwareConsortium/ITK/commits?author=darrent1974)
 
 Most of my recent code is in private repositories.
