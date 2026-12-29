@@ -8,7 +8,7 @@ I have over 30 years of experience building scientific and engineering software,
 
 - **Micro-CT beamline, Australian Synchrotron.** Led development of the beamline's full software pipeline, from camera drivers to CT processing. [Paper, 2026](https://doi.org/10.1107/S160057752600130X)
 - **Fast 3D phase retrieval.** Methods that work on the reconstructed volume instead of on each projection. [Paper, 2019](https://doi.org/10.1107/S1600577519002133) and [paper, 2023](https://doi.org/10.1364/JOSAA.494293)
-- **X-TRACT.** Primary developer of CSIRO's X-ray CT software. I rewrote it for Linux and GPU clusters and supported its users. [Paper, 2012](https://doi.org/10.1109/eScience.2012.6404464)
+- **X-TRACT.** Primary developer of CSIRO's X-ray CT software. I rewrote it for Linux and GPU clusters and supported its users. The Linux version was deployed at the Australian Synchrotron's Imaging and Medical Beamline (IMBL) for CT reconstruction and processing in user experiments. [Paper, 2012](https://doi.org/10.1109/eScience.2012.6404464)
 - **Breast cancer imaging.** Part of the team developing low-dose 3D breast cancer imaging at the Australian Synchrotron, with X-TRACT reconstructing the images. The work continues as the University of Sydney's IMPACT program. [Paper, 2015](https://doi.org/10.1107/S160057751501766X) and [paper, 2019](https://doi.org/10.1002/mp.13842)
 - **ITK.** Merged changes to GPU FFT builds, C++20 support and Python wrapping. [My commits](https://github.com/InsightSoftwareConsortium/ITK/commits?author=darrent1974)
 
